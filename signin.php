@@ -10,8 +10,8 @@
     <section class="login-card">
         <h3>Smart HealthCare Dashboard</h3>
         <p>Please sign in to continue</p>
-
-        <form action="login.php" method="post">
+                    //login.php
+        <form action="login_mongodb.php" method="post">
 
             <div class="input-group">
                 <a href="google-login.php">
@@ -37,9 +37,9 @@
             <div class="hr-text">
                 <span>OR</span>
              </div>
-             <div></div>
+             <div></div>                                       //editprofile2.php
              
-             <div class="line">Don't have an account? <a href="editprofile2.php">Sign Up</a></div>
+             <div class="line">Don't have an account? <a href="signup_mongodb.php">Sign Up</a></div>
         </form>
     </section>
 
